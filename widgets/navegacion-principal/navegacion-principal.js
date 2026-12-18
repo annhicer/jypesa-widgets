@@ -896,7 +896,7 @@
                                             <li><a href="${u('/colecciones/estandar/elements')}" class="option-link" data-p="Elements">Elements</a></li>
                                             <li><a href="${u('/colecciones/estandar/tea-leaf')}" class="option-link" data-p="Tea Leaf">Tea Leaf</a></li>
                                             <li><a href="${u('/colecciones/estandar/rain-forest')}" class="option-link" data-p="Rainforest">Rainforest</a></li>
-                                            <li><a href="${u('/colecciones/estandar/almond-olive')}" class="option-link" data-p="Almond">A&O</a></li>
+                                            <li><a href="${u('/colecciones/estandar/a-and-o')}" class="option-link" data-p="Almond">A&O</a></li>
                                         </ul>
                                     </div>
                                     <div class="menu-section">
@@ -945,7 +945,7 @@
                                             <li><a href="${u('/colecciones/estandar/elements')}" class="option-link" data-p="Elements">Elements</a></li>
                                             <li><a href="${u('/colecciones/estandar/tea-leaf')}" class="option-link" data-p="Tea Leaf">Tea Leaf</a></li>
                                             <li><a href="${u('/colecciones/estandar/rain-forest')}" class="option-link" data-p="Rainforest">Rainforest</a></li>
-                                            <li><a href="${u('/colecciones/estandar/almond-olive')}" class="option-link" data-p="Almond">Almond & Olive</a></li>
+                                            <li><a href="${u('/colecciones/estandar/a-and-o')}" class="option-link" data-p="Almond">A&O</a></li>
                                         </ul>
                                     </div>
                                     <div class="menu-section">
@@ -1003,7 +1003,7 @@
                 <a href="${u('/colecciones/estandar/elements')}" class="mob-link">Elements</a>
                 <a href="${u('/colecciones/estandar/tea-leaf')}" class="mob-link">Tea Leaf</a>
                 <a href="${u('/colecciones/estandar/rain-forest')}" class="mob-link">Rainforest</a>
-                <a href="${u('/colecciones/estandar/almond-olive')}" class="mob-link">A&O</a>
+                <a href="${u('/colecciones/estandar/a-and-o')}" class="mob-link">A&O</a>
 
                 <div class="mob-subcat-title">${t.secSuperior}</div>
                 <a href="${u('/colecciones/superior/cava')}" class="mob-link">Cava</a>
@@ -1028,7 +1028,7 @@
                 <a href="${u('/colecciones/estandar/elements')}" class="mob-link">Elements</a>
                 <a href="${u('/colecciones/estandar/tea-leaf')}" class="mob-link">Tea Leaf</a>
                 <a href="${u('/colecciones/estandar/rain-forest')}" class="mob-link">Rainforest</a>
-                <a href="${u('/colecciones/estandar/almond-olive')}" class="mob-link">Almond & Olive</a>
+                <a href="${u('/colecciones/estandar/a-and-o')}" class="mob-link">A&O</a>
 
                 <div class="mob-subcat-title">${t.secSuperior}</div>
                 <a href="${u('/colecciones/superior/cava')}" class="mob-link">Cava</a>
